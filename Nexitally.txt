@@ -3,3 +3,4 @@ payload:
   - '+.naixinternet.com'
   - '+.naiixi.com'
   - '+.cdn.metaglide.org'
+  - '+.cdn.kineticbloom.org'
