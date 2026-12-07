@@ -20,4 +20,4 @@ payload:
   - DOMAIN-KEYWORD,developerprofiles
   - DOMAIN-KEYWORD,generativelanguage
   - PROCESS-NAME,Antigravity.exe
-  - PROCESS-NAME,language_server.exe
+  - AND,((PROCESS-NAME,language_server_windows_x64.exe),(NOT,((IP-CIDR,100.64.0.0/10,no-resolve))))
