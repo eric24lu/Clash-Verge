@@ -4,8 +4,6 @@ payload:
   - DOMAIN,makersuite.google.com
   - DOMAIN-SUFFIX,aicode.clients6.google.com
   - DOMAIN-SUFFIX,aicode.googleapis.com
-  - DOMAIN-SUFFIX,antigravity.google
-  - DOMAIN-SUFFIX,antigravity.google.com
   - DOMAIN-SUFFIX,apis.google.com
   - DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com
   - DOMAIN-SUFFIX,bard.google.com
@@ -20,6 +18,7 @@ payload:
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,jetski-webchannel.googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-KEYWORD,antigravity
   - DOMAIN-KEYWORD,cloudcode-pa
   - DOMAIN-KEYWORD,developerprofiles
   - DOMAIN-KEYWORD,generativelanguage
